@@ -116,12 +116,12 @@
    <div class="right"><button class="navbutton todayJump" id="todayBtn" title="跳转到今天所在的月份（按美国东部日期）">回到今天</button><select id="yearSelect" class="smallbtn" aria-label="年份"><option value="2026">2026</option><option value="2027">2027</option><option value="2028">2028</option><option value="2029">2029</option></select><div class="seg"><button id="viewMonth" class="active">月历</button><button id="viewYear">全年</button><button id="viewList">事件列表</button><button id="viewTiers">节日分级</button></div></div>
   </div>
   <div class="filters"><input id="search" placeholder="搜索节日 / 事件 / 品类..." aria-label="搜索"><select id="importance"><option value="all">全部重要程度</option><option value="high">仅重点事件</option></select><span class="counter" id="visibleCount"></span></div>
-  <div class="categorybar" id="categoryBar"><span class="categorybar-title">事件分类 · 多选</span><button class="cat-action" id="catAll" type="button">全选</button><button class="cat-action" id="catNone" type="button">清空</button><label class="cat-pill"><input type="checkbox" class="catToggle" value="shopping">购物节日 <small data-category-count="shopping"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="season">消费旺季 <small data-category-count="season"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="culture">人群文化 <small data-category-count="culture"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="sport">体育事件 <small data-category-count="sport"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="supply">供应链提醒 <small data-category-count="supply"></small></label></div>
+  <div class="categorybar" id="categoryBar"><span class="categorybar-title">事件分类 · 多选</span><button class="cat-action" id="catAll" type="button">全选</button><button class="cat-action" id="catNone" type="button">清空</button><label class="cat-pill"><input type="checkbox" class="catToggle" value="shopping">购物节日 <small data-category-count="shopping"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="season">消费旺季 <small data-category-count="season"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="culture">人群文化 <small data-category-count="culture"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="sport">体育事件 <small data-category-count="sport"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="supply">供应链提醒 <small data-category-count="supply"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="wildlife">野生动物与鸟类 <small data-category-count="wildlife"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="ecology">植物与生态变化 <small data-category-count="ecology"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="climate">气候灾害与应急 <small data-category-count="climate"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="geography">地质地貌与水文 <small data-category-count="geography"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="astronomy">天文观测 <small data-category-count="astronomy"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="tourism">区域自然旅游 <small data-category-count="tourism"></small></label><label class="cat-pill"><input type="checkbox" class="catToggle" value="social">社会文化周期 <small data-category-count="social"></small></label></div>
   <div id="calendarArea"></div>
-  <div class="notice">使用方式：在每一天的格子内上下滚动查看所有事项；点击<strong>红色节日条目</strong>查看该节日全部物流方案，点击<strong>日期顶部整行（数字与事项数量区域）</strong>查看当日所有事项。节日采用美国当地日期；“入库日”是活动前可售目标日，并非平台保证入库时效。<strong>分类勾选、方案开关和物流天数会自动记在浏览器中，不必另存文件。</strong>只有新增、修改、删除节日或填写 Walmart 活动日期时，才需要点击「保存到本地 HTML」或「下载 HTML 副本」，让新增事件随文件一起分享。</div>
+  <div class="notice">使用方式：在每一天的格子内上下滚动查看所有事项；点击<strong>红色节日条目</strong>查看该节日全部物流方案，点击<strong>日期顶部整行（数字与事项数量区域）</strong>查看当日所有事项。节日采用美国当地日期；新增自然、生态、灾害和社会周期事件的起止日期为年度运营观察窗口，不代表每天都发生；“入库日”是活动前可售目标日，并非平台保证入库时效。<strong>分类勾选、方案开关和物流天数会自动记在浏览器中，不必另存文件。</strong>只有新增、修改、删除节日或填写 Walmart 活动日期时，才需要点击「保存到本地 HTML」或「下载 HTML 副本」，让新增事件随文件一起分享。</div>
  </main>
  </div>
- <footer class="footer">US COMMERCE PLANNER · 离线单文件 HTML · 2027—2028 · 数据来源：OPM / US Census / FIFA / LA28 / 节日日历。请以平台、货代及仓库最终通知为准。</footer>
+ <footer class="footer">US COMMERCE PLANNER · 离线单文件 HTML · 2027—2028 · 数据来源：OPM / US Census / FIFA / LA28 / NOAA / NPS / BirdCast / MSU Extension / AMS 等。自然现象窗口仅供备货规划，具体以官方当年公告、当地天气及平台规则为准。</footer>
 </div>
 <div id="modalRoot"></div>
 <script>
@@ -129,7 +129,7 @@
 'use strict';
 var STORE='aiden_us_commerce_calendar_v1';
 var routesMeta=[{"name":"合德正班","abbr":"合德正班","css":"blue","color":"#3773e8","schedule":"前一周六提货，周三发出","reference":"到港提取 1～2 天，按 2 天"},{"name":"美森正班","abbr":"美森正班","css":"green","color":"#169d85","schedule":"前一周六提货，周三发出","reference":"到港提取 1～2 天，按 2 天"},{"name":"合德加班","abbr":"合德加班","css":"purple","color":"#9166d8","schedule":"周二提货，周四发出","reference":"到港提取 1～2 天，按 2 天"},{"name":"美森加班","abbr":"美森加班","css":"orange","color":"#e99030","schedule":"周二提货，周四发出","reference":"到港提取 1～2 天，按 2 天"},{"name":"UPS红单","abbr":"UPS红单","css":"amber","color":"#b47332","schedule":"隔天","reference":"原表：红单快递"},{"name":"慢船","abbr":"慢船","css":"slate","color":"#6883a6","schedule":"不定期","reference":"运输 30～40 天，按 40 天"}];
-var categoryNames={shopping:'购物节日',season:'消费旺季',culture:'人群文化',sport:'体育事件',supply:'供应链提醒'};
+var categoryNames={shopping:'购物节日',season:'消费旺季',culture:'人群文化',sport:'体育事件',supply:'供应链提醒',wildlife:'野生动物与鸟类',ecology:'植物与生态变化',climate:'气候灾害与应急',geography:'地质地貌与水文',astronomy:'天文观测',tourism:'区域自然旅游',social:'社会文化周期'};
 var sourceOPM='https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/';
 var sourceEaster='https://www.census.gov/data/software/x13as/genhol/easter-dates.html';
 var sourceFIFA='https://tickets.fifa.com/organisation/fifa-council/media-releases/fifa-womens-world-cup-brazil-2027-dates-confirmed';
@@ -137,6 +137,25 @@ var sourceLA='https://la28.org/en.html';
 var sourceLunar='https://www.chinahighlights.com/travelguide/festivals/when-chinese-new-year.htm';
 var sourceDiwali='https://orsl.usc.edu/life/hindu-holy-days-calendar/';
 var sourceRamadan='https://msa.mtu.edu/islamic-dates/';
+var sourceBirdCast='https://birdcast.org/science-center/peak-migration/';
+var sourceFireflies='https://www.nps.gov/grsm/learn/nature/fireflies.htm';
+var sourceHurricane='https://www.noaa.gov/hurricane-prep';
+var sourceWildfire='https://www.airnow.gov/wildfires/';
+var sourcePollen='https://www.epa.gov/air-research/allergens-and-pollen';
+var sourceTides='https://tidesandcurrents.noaa.gov/';
+var sourceYellowstone='https://www.nps.gov/yell/learn/nature/geyser-predict.htm';
+var sourceYosemite='https://www.nps.gov/yose/planyourvisit/waterfalls.htm';
+var sourceAurora='https://www.swpc.noaa.gov/communities/aurora-dashboard-experimental';
+var sourceMeteor='https://www.amsmeteors.org/meteor-showers/meteor-shower-calendar/';
+var sourceCicada='https://extension.msstate.edu/publications/cicadas-and-tree-health';
+var sourceTidepool='https://www.nps.gov/olym/learn/nature/tidepools.htm';
+var sourceSalt='https://www.blm.gov/visit/bonneville-salt-flats';
+var sourceDunes='https://www.nps.gov/grsa/learn/nature/sand-dunes.htm';
+var sourceGlacier='https://www.nps.gov/glac/learn/nature/glaciers.htm';
+var sourceFallColors='https://www.fs.usda.gov/visit/fall-colors';
+var sourceWhales='https://www.fisheries.noaa.gov/species/humpback-whale';
+var sourceSalmon='https://www.adfg.alaska.gov/index.cfm?adfg=fishingSportFishingInfo.main';
+var sourceSeaTurtle='https://www.fisheries.noaa.gov/feature-story/sea-turtle-nesting-season-has-begun';
 var todayKey=usToday();
 function el(id){return document.getElementById(id)}
 function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(a){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]})}
@@ -154,7 +173,7 @@ function lastWeekday(y,m,w){var last=new Date(Date.UTC(y,m,0,12)).getUTCDate();r
 function easter(y){var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k+7)%7,m=Math.floor((a+11*h+22*l)/451),n=h+l-7*m+114;return key(y,Math.floor(n/31),n%31+1)}
 function safeNumber(v){if(v===''||v===null||v===undefined)return null;var x=Number(v);return Number.isInteger(x)&&x>=0&&x<=365?x:null}
 function routeReady(r){return !!r&&['transit','pickup','delivery','shelving'].every(function(k){return safeNumber(r[k])!==null})}
-var defaultCategories={shopping:true,season:true,culture:true,sport:true,supply:true};
+var defaultCategories={shopping:true,season:true,culture:true,sport:true,supply:true,wildlife:true,ecology:true,climate:true,geography:true,astronomy:true,tourism:true,social:true};
 var defaults={planVersion:2,prepVersion:2,pick:7,prep:4,buffer:0,lead:45,tierDays:{S:45,A:30,B:15},tierAssignments:{},supplyPlan:{pick:7,prep:7,cnyLead:14,nationalLead:7,otherLead:7},routes:[{"enabled":false,"transit":18,"pickup":2,"delivery":7,"shelving":10},{"enabled":true,"transit":17,"pickup":2,"delivery":7,"shelving":10},{"enabled":true,"transit":18,"pickup":2,"delivery":7,"shelving":10},{"enabled":false,"transit":17,"pickup":2,"delivery":7,"shelving":10},{"enabled":false,"transit":3,"pickup":1,"delivery":3,"shelving":3},{"enabled":false,"transit":40,"pickup":3,"delivery":7,"shelving":10}],show:{start:true,finish:true,depart:true,sail:true,port:true,pickup:true,arrival:true,listed:true},categories:defaultCategories,custom:[],edits:{},hidden:[],tba:[]};
 function normalizeState(raw){
  var s=Object.assign({},defaults,raw||{});
@@ -241,6 +260,11 @@ function buildBuiltins(){
  var a=[];
  [2027,2028].forEach(function(y){
  function push(id,name,date,c,p,products,note,source,status,end){addEvent(a,y,id,name,date,c,p,products,note,source,status,end)}
+ function windowPush(id,name,sm,sd,em,ed,c,p,products,note,source,lead){
+  var start=key(y,sm,sd),endYear=em<sm?y+1:y;
+  push(id,name,start,c,p,products,note,source,'estimated',key(endYear,em,ed));
+  a[a.length-1].lead=lead;
+ }
  var thanksgiving=nth(y,11,4,4),black=addDays(thanksgiving,1),small=addDays(thanksgiving,2),cyber=addDays(thanksgiving,4);
  push('newyear','美国元旦',key(y,1,1),'shopping','high','派对用品、家居收纳、健身用品','新年购物与清仓换季；公共假期可能影响收货',sourceOPM);
  push('kings','三王节 / Epiphany',key(y,1,6),'culture','normal','礼品、儿童玩具、节庆用品','美国部分拉美裔家庭的节庆购物机会');
@@ -273,6 +297,66 @@ function buildBuiltins(){
  push('cnnational','中国国庆 / 供应链',key(y,10,1),'supply','normal','','中国工厂、货代和港口可能调整工作时间；确认实际班次');
  if(y===2027){push('womenworldcup','2027 女足世界杯（开幕）','2027-06-24','sport','high','球迷服饰、运动、派对用品','赛事在巴西举行，7月25日决赛；涉及商标及队徽需授权',sourceFIFA,'confirmed','2027-07-25')}
  if(y===2028){push('laolympics','2028 洛杉矶夏季奥运会（开幕）','2028-07-14','sport','high','运动、夏季户外、观赛用品','7月14日至30日；奥运名称、标识及官方授权商品需注意知识产权',sourceLA,'confirmed','2028-07-30');push('laparalympics','2028 洛杉矶残奥会（开幕）','2028-08-15','sport','normal','体育、观赛用品','8月15日至27日；知识产权及授权规则同样适用',sourceLA,'confirmed','2028-08-27')}
+
+ // A/C：鸟类迁徙、鲸类、鲑鱼、帝王蝶、萤火虫及区域野生动物观察。
+ windowPush('bird-spring','春季鸟类迁徙与庭院候鸟活动',3,15,6,15,'wildlife','high','观鸟望远镜背带/胸包、喂鸟器配件、庭院防鸟网、果树网套、水果袋、固定夹、反光驱鸟器、鸟刺','北美春迁大致为3月中旬至6月中旬；美国本土主要高峰多在4月中旬至5月中旬，具体按迁徙通道、县域及天气变化。鸟类观察与庭院防护商品均纳入本事件，不排除A专题商品。',sourceBirdCast,45);
+ windowPush('bird-fall','秋季鸟类迁徙与庭院鸟害防护',8,15,11,15,'wildlife','high','观鸟望远镜背带/胸包、喂鸟器配件、果园防鸟网、水果袋、固定夹、反光驱鸟器','北美秋迁大致为8月中旬至11月中旬；美国本土高峰通常集中在9月中旬至10月中旬。庭院鸟害与观鸟需求并列记录。',sourceBirdCast,45);
+ windowPush('whale-winter','夏威夷及加州鲸类迁徙观测季',12,1,4,30,'wildlife','normal','手机摄影转接器、轻量胸包/背带、光学清洁及防潮用品','夏威夷座头鲸观测季及加州灰鲸迁徙存在不同路线与峰值；本窗口是跨年运营规划，不代表所有海域同步出现。',sourceWhales,45);
+ windowPush('whale-alaska','阿拉斯加鲸类观测季',5,1,9,30,'wildlife','normal','手机摄影转接器、轻量胸包/背带、光学清洁及防潮用品','阿拉斯加夏季观鲸窗口；实际物种、地点和观测月份不同。',sourceWhales,45);
+ windowPush('salmon-alaska','阿拉斯加鲑鱼洄游与观测季',5,1,9,30,'wildlife','normal','轻量摄影配件、望远镜背带、光学清洁用品','洄游时间按鱼种、河流和年份变化；不得把单一河流时间套用全州。',sourceSalmon,45);
+ windowPush('salmon-pnw','太平洋西北鲑鱼洄游观察季',8,15,11,15,'wildlife','normal','轻量摄影配件、望远镜背带、光学清洁用品','太平洋西北不同鲑鱼种群及河流窗口差异较大，按当地鱼种与河流公告核对。',sourceSalmon,45);
+ windowPush('monarch-spring','帝王蝶春季北迁观察窗口',3,1,5,31,'wildlife','normal','折叠昆虫观察网箱、自然观察记录用品','春季北迁沿不同路线分阶段推进，不能按单一州固定日期。',sourceFireflies,30);
+ windowPush('monarch-fall','帝王蝶秋季南迁观察窗口',9,1,11,30,'wildlife','high','折叠昆虫观察网箱、自然观察记录用品','秋季迁徙集中在中部迁徙通道及德州等区域；迁徙热度不等于网箱销量。',sourceFireflies,45);
+ windowPush('firefly','大烟山同步萤火虫观赏季',5,15,6,20,'wildlife','normal','低亮度红光灯、自然观察记录用品、便携收纳','大烟山同步萤火虫每年约持续2—3周，精确时间随土温和湿度变化；以NPS当年公告和抽签安排为准。',sourceFireflies,30);
+ windowPush('turtle','美国东南海岸海龟产卵季',5,1,10,31,'wildlife','normal','红光观察灯、望远镜背带、摄影防潮用品','佛州及东南海岸多个海龟种群有季节性产卵活动；遵守观察距离、照明及海滩保护规定。',sourceSeaTurtle,45);
+ windowPush('elk','落基山地区麋鹿发情观察季',9,1,10,31,'wildlife','normal','望远镜背带、轻量胸包、光学清洁用品','秋季区域性野生动物观察活动；保持安全距离，不以接近或干扰野生动物为商品场景。',sourceGlacier,30);
+
+ // H：花粉、授粉、花期、丰收与落叶造成的具体维护需求。
+ windowPush('tree-pollen','树木花粉季',2,1,5,31,'ecology','high','空调冷凝器清洁刷、翅片梳、过滤器及相关维护配件','树木花粉时间因气候区及树种差异明显；南部通常较早，北部较晚。',sourcePollen,45);
+ windowPush('grass-pollen','草类花粉季',5,1,7,31,'ecology','normal','空调维护刷、过滤配件、室内清洁用品','春末至夏季的区域性窗口，按当地花粉监测调整。',sourcePollen,30);
+ windowPush('ragweed','豚草及秋季杂草花粉季',8,1,10,31,'ecology','normal','过滤配件、空调清洁工具、室内清洁用品','美国许多地区豚草花粉在夏末秋季增加，具体随地区变化。',sourcePollen,30);
+ windowPush('pollination','春夏授粉及花园生态季',3,1,6,30,'ecology','normal','授粉观察用品、花园标识、非活体教育用品','以区域花期和授粉活动为主题；不把授粉活动热度直接等同于商品销量。',sourcePollen,30);
+ windowPush('spring-bloom','美国区域春季花期与野花季',3,1,5,15,'ecology','normal','自然观察记录册、手机摄影配件、轻量户外用品','包括德州蓝帽花、加州野花及其他区域花期；各地花期受降雨和温度影响。',sourceFallColors,30);
+ windowPush('harvest','秋季果园与农场丰收季',8,15,11,15,'ecology','normal','采摘收纳袋、轻量果园工具、农场活动配件','苹果、南瓜及其他区域性采摘活动；商品需求需与具体采摘场景验证。',sourceFallColors,30);
+ windowPush('fall-leaves','秋叶观赏与集中落叶季',9,15,11,30,'ecology','high','落叶清理配件、泳池过滤袜、庭院清洁工具、旅行记录用品','新英格兰、东北部及阿巴拉契亚秋叶窗口因纬度和海拔变化；落叶清理需求通常延续至更晚。',sourceFallColors,45);
+
+ // B：气候灾害及应急防护窗口，日期是风险季而非灾害发生预报。
+ windowPush('hurricane','大西洋飓风季',6,1,11,30,'climate','high','吸水膨胀挡水条、门槛防洪组合、应急防水收纳','NOAA定义的大西洋飓风季为6月1日至11月30日；单次登陆和局地洪水不可预先确定。',sourceHurricane,60);
+ windowPush('wildfire-smoke','美国西部野火及烟霾风险季',5,1,10,31,'climate','normal','合规空气过滤器、滤芯替换件、密封收纳用品','风险因干旱、风场及火情变化；不将本窗口解释为每年都会发生烟霾。',sourceWildfire,45);
+ windowPush('spring-flood','春季融雪与河流洪水风险窗口',3,1,6,15,'climate','normal','门口挡水条、吸水防洪用品、户外防水收纳','落基山融雪及美国中北部春季洪水风险因流域和年份不同。',sourceHurricane,45);
+ windowPush('winter-storm','北部及东北部冬季暴雪结冰季',11,1,3,31,'climate','normal','门窗密封条、除雪及防滑配件、应急收纳','冬季风险窗口，不代表每个地区每年均发生重大暴雪。',sourceHurricane,45);
+
+ // G：潮池、盐滩、沙丘与冰川融水等区域地貌/水文现象。
+ windowPush('tidepool','太平洋沿岸潮池与低潮观察季',5,1,9,30,'geography','normal','防水手机袋、观察记录用品、便携收纳','潮池可全年观察，具体低潮时间按当地潮汐表逐日查询；春夏为部分沿海旅游旺季。',sourceTidepool,30);
+ windowPush('saltflats','犹他州Bonneville盐滩干季及积水变化',6,1,9,30,'geography','normal','防尘摄影配件、鞋套、便携清洁用品','盐滩表面受降水和蒸发影响，干燥程度每年不同；不得把赛事日期或盐滩可通行状态视为固定。',sourceSalt,30);
+ windowPush('dunes','大沙丘春季风沙与沙丘活动窗口',3,1,5,31,'geography','normal','防沙护目配件、相机防尘罩、鞋套','风况每日变化；此处为春季游览和风沙风险的运营规划窗口。',sourceDunes,30);
+ windowPush('glacier-melt','阿拉斯加及冰川国家公园融冰旅游季',6,1,9,15,'geography','normal','防水摄影收纳、轻量胸包、光学防潮用品','融冰与步道开放时间受积雪、道路和年度天气影响。',sourceGlacier,45);
+
+ // D：地热景观、瀑布和区域自然旅游窗口。
+ windowPush('yellowstone-geyser','黄石地热景观及间歇泉旅游季',5,1,9,30,'tourism','normal','自然观察记录用品、手机摄影配件、防水收纳','间歇泉全年活动，游客旺季受道路开放及旅游季影响；喷发预测只适用于部分可预测间歇泉。',sourceYellowstone,45);
+ windowPush('yosemite-waterfall','优胜美地瀑布及融雪高流量观赏季',4,1,6,30,'tourism','normal','防水手机袋、摄影防潮用品、轻量胸包','瀑布流量受积雪和融雪影响，通常春季至初夏较突出，年份差异明显。',sourceYosemite,45);
+
+ // F：每年可重复的天文观测窗口；极光另有地磁条件触发属性。
+ windowPush('aurora-season','阿拉斯加极光观测季（条件触发）',9,1,4,30,'astronomy','normal','三脚架、手机摄影夹、备用电源、低温防护配件','阿拉斯加通常秋冬至早春有较长黑夜观测窗口；美国本土48州须依NOAA地磁预报，强地磁暴时才可能向南扩展。',sourceAurora,45);
+ windowPush('quadrantids','象限仪座流星雨观测窗口',1,1,1,5,'astronomy','normal','手机三脚架、红光灯、星图记录用品','每年1月初的年度流星雨窗口；峰值受月相和天气影响。',sourceMeteor,30);
+ windowPush('spring-meteors','春季流星雨观测窗口（天琴座/宝瓶座）',4,16,5,10,'astronomy','normal','手机三脚架、红光灯、星图记录用品','包含天琴座及宝瓶座η流星雨的大致活动期，峰值日期每年核对。',sourceMeteor,30);
+ windowPush('perseids','英仙座流星雨观测窗口',7,17,8,24,'astronomy','high','手机三脚架、摄影夹、红光灯、便携电源','每年夏季重复，峰值通常在8月中旬；云量、月光和观测地暗夜条件影响体验。',sourceMeteor,45);
+ windowPush('autumn-meteors','秋冬流星雨观测窗口（猎户座/狮子座/双子座）',10,2,12,17,'astronomy','normal','手机三脚架、红光灯、星图记录用品','包含多个年度流星雨窗口，具体峰值需按当年天文日历更新。',sourceMeteor,45);
+
+ // I：毕业、宿舍入住、场馆规则和户外节庆。
+ windowPush('graduation','美国大学毕业季',4,15,6,30,'social','high','毕业礼品袋、相框、拍照配件、庆祝装饰','美国高校毕业典礼日期由学校决定，春季毕业主要集中在4—6月。',sourceOPM,45);
+ windowPush('dorm-movein','大学宿舍入住与搬迁窗口',7,15,9,15,'social','high','床边悬挂收纳袋、床下收纳、洗衣袋、桌面整理用品','不同学校入住时间不同；与既有返校购物季并列记录，宿舍收纳商品在此关联，不另建重复SKU。',sourceOPM,60);
+ windowPush('spring-break','美国春假及春季户外旅行窗口',3,1,4,30,'social','normal','旅行收纳、防水袋、海滩及户外小件','学校春假日期因地区和学区不同而变化。',sourceOPM,30);
+ windowPush('stadium-clear-bag','体育场馆赛事季与透明包规则',8,1,2,28,'social','normal','透明场馆包、便携雨披、座椅垫、耳塞','NFL及大学橄榄球等赛季覆盖秋冬；各场馆、赛事和主办方规则不同，必须逐场核对尺寸及允许物品。',sourceOPM,45);
+ windowPush('outdoor-festival','美国户外节庆与音乐活动季',4,1,10,31,'social','normal','透明包、便携雨披、轻量坐垫、耳塞','各州节庆及音乐活动分散举办，需以具体活动规则验证商品适配，不将活动数量等同销量。',sourceOPM,30);
+
+ if(y===2027){
+  windowPush('brood-xxii','2027年Brood XXII十三年蝉集中羽化',4,25,6,15,'wildlife','high','门窗纱网修补、纱窗补片、通用防虫网','重点区域为路易斯安那州及密西西比州部分县；预计春末出现，具体羽化受土温影响。只做区域性小批测试，不建立全国性蝉类专属库存。',sourceCicada,45);
+  push('eclipse-2027-us','2027年8月2日日全食（美国仅缅因州极小范围日偏食）','2027-08-02','astronomy','normal','不建议美国全国备货；仅作天象信息记录','日全食带不经过美国；美国仅缅因州极东部可见极小范围日偏食，不应按美国全国日食眼镜需求备货。',sourceEclipse,'confirmed','2027-08-02');
+ }
+ if(y===2028){
+  windowPush('brood-xxiii','2028年Brood XXIII十三年蝉集中羽化',4,25,6,15,'wildlife','normal','门窗纱网修补、纱窗补片、通用防虫网','密西西比河谷及密西西比州多个县域可能出现；按当地县域地图和当年土温公告确认。',sourceCicada,45);
+ }
  });
  return a;
 }
