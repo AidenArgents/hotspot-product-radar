@@ -154,6 +154,9 @@ var sourceDunes='https://www.nps.gov/grsa/learn/nature/sand-dunes.htm';
 var sourceGlacier='https://www.nps.gov/glac/learn/nature/glaciers.htm';
 var sourceFallColors='https://www.fs.usda.gov/visit/fall-colors';
 var sourceWhales='https://www.fisheries.noaa.gov/species/humpback-whale';
+var sourceGrayWhale='https://www.fisheries.noaa.gov/species/gray-whale';
+var sourceMonarch='https://www.fws.gov/species/monarch-butterfly-danaus-plexippus';
+var sourceElk='https://www.nps.gov/romo/learn/nature/elk.htm';
 var sourceSalmon='https://www.adfg.alaska.gov/index.cfm?adfg=fishingSportFishingInfo.main';
 var sourceSeaTurtle='https://www.fisheries.noaa.gov/feature-story/sea-turtle-nesting-season-has-begun';
 var todayKey=usToday();
@@ -301,30 +304,31 @@ function buildBuiltins(){
  // A/C：鸟类迁徙、鲸类、鲑鱼、帝王蝶、萤火虫及区域野生动物观察。
  windowPush('bird-spring','春季鸟类迁徙与庭院候鸟活动',3,15,6,15,'wildlife','high','观鸟望远镜背带/胸包、喂鸟器配件、庭院防鸟网、果树网套、水果袋、固定夹、反光驱鸟器、鸟刺','北美春迁大致为3月中旬至6月中旬；美国本土主要高峰多在4月中旬至5月中旬，具体按迁徙通道、县域及天气变化。鸟类观察与庭院防护商品均纳入本事件，不排除A专题商品。',sourceBirdCast,45);
  windowPush('bird-fall','秋季鸟类迁徙与庭院鸟害防护',8,15,11,15,'wildlife','high','观鸟望远镜背带/胸包、喂鸟器配件、果园防鸟网、水果袋、固定夹、反光驱鸟器','北美秋迁大致为8月中旬至11月中旬；美国本土高峰通常集中在9月中旬至10月中旬。庭院鸟害与观鸟需求并列记录。',sourceBirdCast,45);
- windowPush('whale-winter','夏威夷及加州鲸类迁徙观测季',12,1,4,30,'wildlife','normal','手机摄影转接器、轻量胸包/背带、光学清洁及防潮用品','夏威夷座头鲸观测季及加州灰鲸迁徙存在不同路线与峰值；本窗口是跨年运营规划，不代表所有海域同步出现。',sourceWhales,45);
+ windowPush('whale-winter','夏威夷座头鲸观测季',12,1,4,30,'wildlife','normal','手机摄影转接器、轻量胸包/背带、光学清洁及防潮用品','夏威夷座头鲸冬季迁徙及观测窗口；具体峰值受海域和年度情况影响。',sourceWhales,45);
+ windowPush('whale-california','加州灰鲸迁徙观测季',12,1,5,31,'wildlife','normal','手机摄影转接器、轻量胸包/背带、光学清洁及防潮用品','加州沿岸灰鲸迁徙分北迁和南迁阶段，沿岸地点及月份不同。',sourceGrayWhale,45);
  windowPush('whale-alaska','阿拉斯加鲸类观测季',5,1,9,30,'wildlife','normal','手机摄影转接器、轻量胸包/背带、光学清洁及防潮用品','阿拉斯加夏季观鲸窗口；实际物种、地点和观测月份不同。',sourceWhales,45);
  windowPush('salmon-alaska','阿拉斯加鲑鱼洄游与观测季',5,1,9,30,'wildlife','normal','轻量摄影配件、望远镜背带、光学清洁用品','洄游时间按鱼种、河流和年份变化；不得把单一河流时间套用全州。',sourceSalmon,45);
  windowPush('salmon-pnw','太平洋西北鲑鱼洄游观察季',8,15,11,15,'wildlife','normal','轻量摄影配件、望远镜背带、光学清洁用品','太平洋西北不同鲑鱼种群及河流窗口差异较大，按当地鱼种与河流公告核对。',sourceSalmon,45);
- windowPush('monarch-spring','帝王蝶春季北迁观察窗口',3,1,5,31,'wildlife','normal','折叠昆虫观察网箱、自然观察记录用品','春季北迁沿不同路线分阶段推进，不能按单一州固定日期。',sourceFireflies,30);
- windowPush('monarch-fall','帝王蝶秋季南迁观察窗口',9,1,11,30,'wildlife','high','折叠昆虫观察网箱、自然观察记录用品','秋季迁徙集中在中部迁徙通道及德州等区域；迁徙热度不等于网箱销量。',sourceFireflies,45);
+ windowPush('monarch-spring','帝王蝶春季北迁观察窗口',3,1,5,31,'wildlife','normal','折叠昆虫观察网箱、自然观察记录用品','春季北迁沿不同路线分阶段推进，不能按单一州固定日期。',sourceMonarch,30);
+ windowPush('monarch-fall','帝王蝶秋季南迁观察窗口',9,1,11,30,'wildlife','high','折叠昆虫观察网箱、自然观察记录用品','秋季迁徙集中在中部迁徙通道及德州等区域；迁徙热度不等于网箱销量。',sourceMonarch,45);
  windowPush('firefly','大烟山同步萤火虫观赏季',5,15,6,20,'wildlife','normal','低亮度红光灯、自然观察记录用品、便携收纳','大烟山同步萤火虫每年约持续2—3周，精确时间随土温和湿度变化；以NPS当年公告和抽签安排为准。',sourceFireflies,30);
  windowPush('turtle','美国东南海岸海龟产卵季',5,1,10,31,'wildlife','normal','红光观察灯、望远镜背带、摄影防潮用品','佛州及东南海岸多个海龟种群有季节性产卵活动；遵守观察距离、照明及海滩保护规定。',sourceSeaTurtle,45);
- windowPush('elk','落基山地区麋鹿发情观察季',9,1,10,31,'wildlife','normal','望远镜背带、轻量胸包、光学清洁用品','秋季区域性野生动物观察活动；保持安全距离，不以接近或干扰野生动物为商品场景。',sourceGlacier,30);
+ windowPush('elk','落基山地区麋鹿发情观察季',9,1,10,31,'wildlife','normal','望远镜背带、轻量胸包、光学清洁用品','秋季区域性野生动物观察活动；保持安全距离，不以接近或干扰野生动物为商品场景。',sourceElk,30);
 
  // H：花粉、授粉、花期、丰收与落叶造成的具体维护需求。
  windowPush('tree-pollen','树木花粉季',2,1,5,31,'ecology','high','空调冷凝器清洁刷、翅片梳、过滤器及相关维护配件','树木花粉时间因气候区及树种差异明显；南部通常较早，北部较晚。',sourcePollen,45);
  windowPush('grass-pollen','草类花粉季',5,1,7,31,'ecology','normal','空调维护刷、过滤配件、室内清洁用品','春末至夏季的区域性窗口，按当地花粉监测调整。',sourcePollen,30);
  windowPush('ragweed','豚草及秋季杂草花粉季',8,1,10,31,'ecology','normal','过滤配件、空调清洁工具、室内清洁用品','美国许多地区豚草花粉在夏末秋季增加，具体随地区变化。',sourcePollen,30);
- windowPush('pollination','春夏授粉及花园生态季',3,1,6,30,'ecology','normal','授粉观察用品、花园标识、非活体教育用品','以区域花期和授粉活动为主题；不把授粉活动热度直接等同于商品销量。',sourcePollen,30);
- windowPush('spring-bloom','美国区域春季花期与野花季',3,1,5,15,'ecology','normal','自然观察记录册、手机摄影配件、轻量户外用品','包括德州蓝帽花、加州野花及其他区域花期；各地花期受降雨和温度影响。',sourceFallColors,30);
- windowPush('harvest','秋季果园与农场丰收季',8,15,11,15,'ecology','normal','采摘收纳袋、轻量果园工具、农场活动配件','苹果、南瓜及其他区域性采摘活动；商品需求需与具体采摘场景验证。',sourceFallColors,30);
+ windowPush('pollination','春夏授粉及花园生态季',3,1,6,30,'ecology','normal','授粉观察用品、花园标识、非活体教育用品','以区域花期和授粉活动为主题；不把授粉活动热度直接等同于商品销量。','',30);
+ windowPush('spring-bloom','美国区域春季花期与野花季',3,1,5,15,'ecology','normal','自然观察记录册、手机摄影配件、轻量户外用品','包括德州蓝帽花、加州野花及其他区域花期；各地花期受降雨和温度影响。','',30);
+ windowPush('harvest','秋季果园与农场丰收季',8,15,11,15,'ecology','normal','采摘收纳袋、轻量果园工具、农场活动配件','苹果、南瓜及其他区域性采摘活动；商品需求需与具体采摘场景验证。','',30);
  windowPush('fall-leaves','秋叶观赏与集中落叶季',9,15,11,30,'ecology','high','落叶清理配件、泳池过滤袜、庭院清洁工具、旅行记录用品','新英格兰、东北部及阿巴拉契亚秋叶窗口因纬度和海拔变化；落叶清理需求通常延续至更晚。',sourceFallColors,45);
 
  // B：气候灾害及应急防护窗口，日期是风险季而非灾害发生预报。
  windowPush('hurricane','大西洋飓风季',6,1,11,30,'climate','high','吸水膨胀挡水条、门槛防洪组合、应急防水收纳','NOAA定义的大西洋飓风季为6月1日至11月30日；单次登陆和局地洪水不可预先确定。',sourceHurricane,60);
  windowPush('wildfire-smoke','美国西部野火及烟霾风险季',5,1,10,31,'climate','normal','合规空气过滤器、滤芯替换件、密封收纳用品','风险因干旱、风场及火情变化；不将本窗口解释为每年都会发生烟霾。',sourceWildfire,45);
- windowPush('spring-flood','春季融雪与河流洪水风险窗口',3,1,6,15,'climate','normal','门口挡水条、吸水防洪用品、户外防水收纳','落基山融雪及美国中北部春季洪水风险因流域和年份不同。',sourceHurricane,45);
- windowPush('winter-storm','北部及东北部冬季暴雪结冰季',11,1,3,31,'climate','normal','门窗密封条、除雪及防滑配件、应急收纳','冬季风险窗口，不代表每个地区每年均发生重大暴雪。',sourceHurricane,45);
+ windowPush('spring-flood','春季融雪与河流洪水风险窗口',3,1,6,15,'climate','normal','门口挡水条、吸水防洪用品、户外防水收纳','落基山融雪及美国中北部春季洪水风险因流域和年份不同。','',45);
+ windowPush('winter-storm','北部及东北部冬季暴雪结冰季',11,1,3,31,'climate','normal','门窗密封条、除雪及防滑配件、应急收纳','冬季风险窗口，不代表每个地区每年均发生重大暴雪。','',45);
 
  // G：潮池、盐滩、沙丘与冰川融水等区域地貌/水文现象。
  windowPush('tidepool','太平洋沿岸潮池与低潮观察季',5,1,9,30,'geography','normal','防水手机袋、观察记录用品、便携收纳','潮池可全年观察，具体低潮时间按当地潮汐表逐日查询；春夏为部分沿海旅游旺季。',sourceTidepool,30);
@@ -344,11 +348,11 @@ function buildBuiltins(){
  windowPush('autumn-meteors','秋冬流星雨观测窗口（猎户座/狮子座/双子座）',10,2,12,17,'astronomy','normal','手机三脚架、红光灯、星图记录用品','包含多个年度流星雨窗口，具体峰值需按当年天文日历更新。',sourceMeteor,45);
 
  // I：毕业、宿舍入住、场馆规则和户外节庆。
- windowPush('graduation','美国大学毕业季',4,15,6,30,'social','high','毕业礼品袋、相框、拍照配件、庆祝装饰','美国高校毕业典礼日期由学校决定，春季毕业主要集中在4—6月。',sourceOPM,45);
- windowPush('dorm-movein','大学宿舍入住与搬迁窗口',7,15,9,15,'social','high','床边悬挂收纳袋、床下收纳、洗衣袋、桌面整理用品','不同学校入住时间不同；与既有返校购物季并列记录，宿舍收纳商品在此关联，不另建重复SKU。',sourceOPM,60);
- windowPush('spring-break','美国春假及春季户外旅行窗口',3,1,4,30,'social','normal','旅行收纳、防水袋、海滩及户外小件','学校春假日期因地区和学区不同而变化。',sourceOPM,30);
- windowPush('stadium-clear-bag','体育场馆赛事季与透明包规则',8,1,2,28,'social','normal','透明场馆包、便携雨披、座椅垫、耳塞','NFL及大学橄榄球等赛季覆盖秋冬；各场馆、赛事和主办方规则不同，必须逐场核对尺寸及允许物品。',sourceOPM,45);
- windowPush('outdoor-festival','美国户外节庆与音乐活动季',4,1,10,31,'social','normal','透明包、便携雨披、轻量坐垫、耳塞','各州节庆及音乐活动分散举办，需以具体活动规则验证商品适配，不将活动数量等同销量。',sourceOPM,30);
+ windowPush('graduation','美国大学毕业季',4,15,6,30,'social','high','毕业礼品袋、相框、拍照配件、庆祝装饰','美国高校毕业典礼日期由学校决定，春季毕业主要集中在4—6月。','',45);
+ windowPush('dorm-movein','大学宿舍入住与搬迁窗口',7,15,9,15,'social','high','床边悬挂收纳袋、床下收纳、洗衣袋、桌面整理用品','不同学校入住时间不同；与既有返校购物季并列记录，宿舍收纳商品在此关联，不另建重复SKU。','',60);
+ windowPush('spring-break','美国春假及春季户外旅行窗口',3,1,4,30,'social','normal','旅行收纳、防水袋、海滩及户外小件','学校春假日期因地区和学区不同而变化。','',30);
+ windowPush('stadium-clear-bag','体育场馆赛事季与透明包规则',8,1,2,28,'social','normal','透明场馆包、便携雨披、座椅垫、耳塞','NFL及大学橄榄球等赛季覆盖秋冬；各场馆、赛事和主办方规则不同，必须逐场核对尺寸及允许物品。','',45);
+ windowPush('outdoor-festival','美国户外节庆与音乐活动季',4,1,10,31,'social','normal','透明包、便携雨披、轻量坐垫、耳塞','各州节庆及音乐活动分散举办，需以具体活动规则验证商品适配，不将活动数量等同销量。','',30);
 
  if(y===2027){
   windowPush('brood-xxii','2027年Brood XXII十三年蝉集中羽化',4,25,6,15,'wildlife','high','门窗纱网修补、纱窗补片、通用防虫网','重点区域为路易斯安那州及密西西比州部分县；预计春末出现，具体羽化受土温影响。只做区域性小批测试，不建立全国性蝉类专属库存。',sourceCicada,45);
