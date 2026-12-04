@@ -594,10 +594,11 @@ function renderStats(){
  else {el('statNext').textContent='—';el('statNextNote').textContent='当前没有未来行动节点'}
 }
 function eventPill(it){
- var type=it.type==='event'?(it.event.supply?'supply':'holiday'):it.route.css;
- // 红色销售节日和米色供应链假期均可点击查看各自不同的倒排详情。
+ var categoryColor={wildlife:'green',ecology:'green',climate:'amber',geography:'slate',astronomy:'purple',tourism:'blue',social:'orange'};
+ var type=it.type==='event'?(it.event.supply?'supply':'holiday '+(categoryColor[it.event.category]||'')):it.route.css;
+ // 传统节日保持红色；自然生态、灾害、地理、天文、旅游和社会周期按分类着色；供应链假期为米色。
  if(it.type==='event'){
-  return '<button type="button" class="entry '+(it.event.supply?'supply':'holiday')+'" data-event-id="'+esc(it.event.id)+'" title="查看 '+esc(it.label)+(it.event.supply?' 的节前最后出货计划':' 的全部物流方案')+'">'+esc(it.label)+'</button>';
+  return '<button type="button" class="entry '+type+'" data-event-id="'+esc(it.event.id)+'" title="查看 '+esc(it.label)+(it.event.supply?' 的节前最后出货计划':' 的全部物流方案')+'">'+esc(it.label)+'</button>';
  }
  var tip=it.adjustment?it.adjustment.tooltip:it.label;
  var shift=it.adjustment?' ↶'+it.adjustment.days+'天':'';
