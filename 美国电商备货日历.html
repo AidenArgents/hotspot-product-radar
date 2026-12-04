@@ -924,8 +924,7 @@ function shift(n){
  if(visibleYear<2026){visibleYear=2026;visibleMonth=1}if(visibleYear>2029){visibleYear=2029;visibleMonth=12}
  render();
 }
-try{initControls();bind();render();renderSaveStatus();refreshReminderFeed();}
-catch(err){console.error('Calendar initialization failed:',err);var box=document.createElement('div');box.style.cssText='position:fixed;z-index:99999;left:16px;right:16px;bottom:16px;padding:14px 18px;background:#fff0f0;color:#8b1e2b;border:2px solid #d66;border-radius:10px;font:14px/1.5 monospace;white-space:pre-wrap';box.textContent='日历初始化失败：'+(err&&err.stack?err.stack:String(err));document.body.appendChild(box);}
+initControls();bind();render();renderSaveStatus();refreshReminderFeed();
 })();
 </script>
 </body></html>
